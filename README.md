@@ -1,5 +1,10 @@
 # SwitchPatchConverter
 
+## Download Link
+https://github.com/mysterypaintwo/SwitchPatchConverter/archive/refs/heads/main.zip
+
+## About
+
 Convert supported Atmosphère cheat files (`cheats.txt`) into IPS patches compatible with kaiHEN's ExeFS LayeredFS patch system.
 
 The converter automatically extracts the game's build ID from its `main` NSO, converts supported cheat instructions into IPS patches, and generates the directory structure needed for your SD card.
@@ -61,7 +66,7 @@ Download or clone this repository:
 git clone https://github.com/YOUR_USERNAME/Atmosphere-to-kaiHEN.git
 ```
 
-Alternatively, download the repository as a ZIP and extract it.
+Alternatively, [download the repository as a ZIP](https://github.com/mysterypaintwo/SwitchPatchConverter/archive/refs/heads/main.zip) and extract it.
 
 The directory structure should look like this:
 
