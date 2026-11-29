@@ -63,7 +63,7 @@ brew install python
 Download or clone this repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Atmosphere-to-kaiHEN.git
+git clone https://github.com/mysterypaintwo/Atmosphere-to-kaiHEN.git
 ```
 
 Alternatively, [download the repository as a ZIP](https://github.com/mysterypaintwo/SwitchPatchConverter/archive/refs/heads/main.zip) and extract it.
